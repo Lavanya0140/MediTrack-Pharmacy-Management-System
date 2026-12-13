@@ -1,4 +1,3 @@
-
 package database;
 
 import java.sql.Connection;
@@ -12,7 +11,7 @@ public class DBConnection {
         try {
             String url = "jdbc:mysql://localhost:3306/meditrack_db";
             String user = "root";
-            String password = "DB_PASSWORD";
+            String password = "Lavanyada@14";
 
             Connection con = DriverManager.getConnection(
                 url, user, password
